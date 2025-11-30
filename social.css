@@ -1,0 +1,54 @@
+.social-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body {
+  background-color: #141414;
+  font-family: "Merriweather Sans", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #1f1f1f;
+  width: 30rem;
+  padding: 20px;
+  border-radius: 12px;
+}
+.social {
+  background-color: #333333;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  padding-block: 15px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.address {
+  color: #c7e854;
+  display: flex;
+  justify-content: center;
+}
+.quote {
+  color: #969595;
+  display: flex;
+  justify-content: center;
+  margin-block: 30px;
+}
+.name {
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+.profile-picture {
+  border-radius: 50%;
+  width: 5rem;
+}
+.avatar-container {
+  display: flex;
+  justify-content: center;
+}
